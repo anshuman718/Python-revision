@@ -155,3 +155,9 @@ receipt = process_checkout(my_cart, coupon_code="TECH10", tax_rate=0.08)
 print(receipt)
 
 
+
+
+# solution for question two:
+
+
+
