@@ -42,5 +42,5 @@ for number in range(START, END + 1):
 
 print("Finished testing 7316–8000.")
 
-
+# program succesfull
 # Result of the program : 7322
