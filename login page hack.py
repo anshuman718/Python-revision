@@ -35,7 +35,7 @@ for number in range(START, END + 1):
     # IMPORTANT:
     # Instead of Alt+Left, reload the local login page.
     pyautogui.hotkey("ctrl", "l")
-    pyautogui.write("https://dramdav.com/OSM")
+    pyautogui.write("https://*********.com")
     pyautogui.press("enter")
     time.sleep(0.3)
     pyautogui.click(701,1063)
