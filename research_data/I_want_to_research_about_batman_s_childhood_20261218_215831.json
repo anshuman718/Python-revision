@@ -1,0 +1,192 @@
+{
+    "topic": "I want to research about batman's childhood",
+    "date": "2026-12-18T21:58:31.182140",
+    "total_sources_found": 23,
+    "successful_extractions": 1,
+    "sources": [
+        {
+            "title": "Batman: How His Childhood Shaped His Worldview | HoloDream",
+            "url": "/go/v1/AbbxZB5DlJLcayVfEAEwtLGhPMQ6vECUxmWx8ovcihC_n2TRGZA0UvHvx2rHpVb9ccL4r8W9VoxpBtxHdx1Whc_AOgwzHR-asg8pf4Qv648x1euv1nsxa1G8b9_QZE3qjmHng2WgY4hfJ8rRIdrXkE3y2YZEDlQNT1_knny4qJ32VFLcnDSuSlyfK41RCSX9_aF2WPovje9IOdIDJeEHmaV_UAwH4jsujY94OtQDqWw_V5NWDtNFTcuZ0r6jTw8",
+            "snippet": "March 17, 2025 - By embracing the image of the bat, Bruce turned his childhood terror into a symbol of strength.",
+            "domain": "",
+            "content": "",
+            "extraction_status": "Failed: Request URL is missing an 'http://' or 'https://' protocol."
+        },
+        {
+            "title": "Batman's Secret Origin Story: How a Traumatic, Real Event Created the Dark Knight",
+            "url": "/go/v1/AbbxZB5DlJLcayVfEAEwtLGhPMQ6vECUxmWx8ovchfxfXVh-O8Hqa7O2WCyBc4KJb1eOR5JcU7zpnnGV9wX94tTTyS7FK_67uDb62PZBQqP8BY6A95gkWi3kWZtGEcoE2DciGaqLbbC65wWo6dCJQxCgQs6Gq8fL4nT7erbrGfjdcGJqwhwNn01lFddrAgoh7fWm5Y-8f-7WlKcx2Vs8qRvLndflA0cLAdjyYWMdAoogup1acpSnEVbdFEVCX3OtL0dveei_bhgGCuzvhgI",
+            "snippet": "May 6, 2014 - A 1989 story, “Blind Justice,” written by Sam Hamm, depicts Batman as being plagued by anguish, nightmares, and wracking guilt.",
+            "domain": "",
+            "content": "",
+            "extraction_status": "Failed: Request URL is missing an 'http://' or 'https://' protocol."
+        },
+        {
+            "title": "Everything to Know About Bruce Wayne’s Childhood Before Crime Alley - ComicBook.com",
+            "url": "/go/v1/AbbxZB5DlJLcayVfEAEwtLGhPMQ6vECUxmWx8ovcgn9x2J6ou4qWl1H5-RkgYClZWExLZCcscKvClhjnAc8Kc5iyvC925N5Vm0TPO5k_bG7hFuR75WqXlm19BMfdJ_VEBmy8jzw7WInj4H8V9o5XiH_agpE3Uj9BUqxWUqFXxJaPRcR7_0sJ-nbMvk8ArHNOwPF9IYCjCec9mKlqHe2uCHxY5b1b_5Em-0eyaTK-LojBVXwAOY2g3vNJfqubx07KeojbBEb6JNZibzzm2g19U3cmp7BYZlkP",
+            "snippet": "2 weeks ago - Another element that comics have been consistent about over the decades is that Bruce had a close relationship with his mother.",
+            "domain": "",
+            "content": "",
+            "extraction_status": "Failed: Request URL is missing an 'http://' or 'https://' protocol."
+        },
+        {
+            "title": "Becoming the Bat: The History of Batman's Many Origins",
+            "url": "/go/v1/AbbxZB5DlJLcayVfEAEwtLGhPMQ6vECUxmWx8ovciSJ7ItkGitnucXM2zn-vqDeZomkvpxBYFyADBn8rWV27j3qVHr-Kqq9yZff1BCnK8sUhLXDmuClww7TtcpnJFAvMWXs-fbOtKZUSSd4D7-FUyQHe3u8rIefXo_uhIB7DYtf4Q8dSm85X5MsQWePKdk7FY6t4dlxxAYOODbOcoBjIzgMF",
+            "snippet": "December 10, 2016 - …in a manner that totally didn't foreshadow his eventual supervillain career, Tommy was Bruce's childhood neighbor with a dark secret.",
+            "domain": "",
+            "content": "",
+            "extraction_status": "Failed: Request URL is missing an 'http://' or 'https://' protocol."
+        },
+        {
+            "title": "Origin of Batman - Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Origin_of_Batman",
+            "snippet": "The origin of Batman depicts the events that cause a young Bruce Wayne to become Batman. The core event—the murder of Bruce's parents Thomas and Martha Wayne at the hands of Joe Chill —has remained fairly unchanged, but the aftermath and Bruce's journey to become Batman were not detailed until later years. The story first appeared in Detective Comics #33 (November 1939), and was retold in ...",
+            "domain": "en.wikipedia.org",
+            "content": "",
+            "extraction_status": "Failed: Client error '403 Forbidden' for url 'https://en.wikipedia.org/wiki/Origin_of_Batman'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        },
+        {
+            "title": "Batman - Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Batman",
+            "snippet": "Batman[b] is a superhero who appears in American comic books published by DC Comics. Batman was created by writer Bill Finger and artist Bob Kane, and debuted in the 27th issue of the comic book Detective Comics on March 30, 1939. In the DC Universe, Batman is the alias of Bruce Wayne, a wealthy American playboy, philanthropist, and industrialist who resides in the fictional Gotham City ...",
+            "domain": "en.wikipedia.org",
+            "content": "",
+            "extraction_status": "Failed: Client error '403 Forbidden' for url 'https://en.wikipedia.org/wiki/Batman'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        },
+        {
+            "title": "Batman | Story, TV Show, Movies, Actors, & Animated Series | Britannica",
+            "url": "/go/v1/AbbxZB5DlJLcayVfEAEwtLGhPMQ6vECUxmWx8ovckAALkbKZNVTXwiwY0lPFPqA-vZJEoLW9GmKV6-aoaCtBKeuiRgzOq-AndH-6uiVlJnQQWozdbvbtEDU1EGtGENmL_Ec57aIiQ5pKLZwY7VwK3t6rg27AtIhnGdESqWB6Ih2254S-DNeEvA0ulmGL_5X8jUhqWJohupG34xGBTaFm3tT8kZBZn-3vUTZIWOEC",
+            "snippet": "5 days ago - Batman’s origin story is as follows: Bruce Wayne was a child when he witnessed the murder of his parents.",
+            "domain": "",
+            "content": "",
+            "extraction_status": "Failed: Request URL is missing an 'http://' or 'https://' protocol."
+        },
+        {
+            "title": "I’m Batman: History and Science of Batman for Kids | Chicago Public Library",
+            "url": "/go/v1/AbbxZB5DlJLcayVfEAEwtLGhPMQ6vECUxmWx8ovckiA1s_crJYJTrS7V1-HtH5qMHsJhswi0c3WvfMt057aT0XvPM0GOOrLASLPjFhXPWcmXy25CTjXdY098VsjANLCFwifRNjahj5XAwrdRF_WXxLPjS2tkFzhPEaJugw5lolg4jHMJp1K0nzX0QhMhd-E6Umtwfn226eYLVSb-SDyFPMholAlTDYLwFLxKqv8jgebsP4yXs1PDUf1Jasp59QkfCQ",
+            "snippet": "April 29, 2024 - Batman: Adventures of the Dark Knight starts at the beginning, from Batman's childhood through his training.",
+            "domain": "",
+            "content": "",
+            "extraction_status": "Failed: Request URL is missing an 'http://' or 'https://' protocol."
+        },
+        {
+            "title": "Why Has Batman’s Origin Remained So Iconic? | The Artifice",
+            "url": "/go/v1/AbbxZB5DlJLcayVfEAEwtLGhPMQ6vECUxmWx8ovck0RNhaplMbhp21ka62VARY2N3OChHqlLwaY5LyyrRbI2SPavApc7wku0AW5clTMQ_oWStaXmA3Js76CSLHHwvrM6WkI0GO4EcN2zFE0BZIMqy7N0P0KoF_IMX8dMFuwz5PEdcDgg2f31RucIlAKZcXyXLyrQIWMTyl04CA",
+            "snippet": "All we need to know about Batman’s childhood was the thing that made him become Batman.",
+            "domain": "",
+            "content": "",
+            "extraction_status": "Failed: Request URL is missing an 'http://' or 'https://' protocol."
+        },
+        {
+            "title": "What is the origin story of the superhero Batman? | Britannica",
+            "url": "https://www.britannica.com/question/What-is-the-origin-story-of-the-superhero-Batman",
+            "snippet": "Batman’s origin story is as follows: Bruce Wayne was a child when he witnessed the murder of his parents. The grief-stricken boy dedicated his existence to avenging their murders by “spending the rest of my life warring on all criminals.” He chose a bat as the basis for his crime-fighting disguise and thus became Batman.",
+            "domain": "www.britannica.com",
+            "content": "",
+            "extraction_status": "Failed: Client error '403 Forbidden' for url 'https://www.britannica.com/question/What-is-the-origin-story-of-the-superhero-Batman'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        },
+        {
+            "title": "How did Bruce Wayne become Batman? | Britannica",
+            "url": "https://www.britannica.com/topic/How-did-Bruce-Wayne-become-Batman",
+            "snippet": "Bruce Wayne became Batman following the tragic murder of his parents, Thomas and Martha Wayne. While the family was leaving a movie theater in Gotham City, a gunman robbed and killed them as a young Bruce watched. Deeply affected by this trauma, Bruce dedicated his life to avenging their deaths by warring on all criminals.",
+            "domain": "www.britannica.com",
+            "content": "",
+            "extraction_status": "Failed: Client error '403 Forbidden' for url 'https://www.britannica.com/topic/How-did-Bruce-Wayne-become-Batman'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        },
+        {
+            "title": "Everything to Know About Bruce Wayne’s Childhood Before Crime ...",
+            "url": "https://comicbook.com/comics/list/everything-to-know-about-bruce-waynes-childhood-before-crime-alley/",
+            "snippet": "Dec 5, 2026 · Everyone know's Batman's origin story. But we often forget the details about his childhood before that fateful night in Crime Alley.",
+            "domain": "comicbook.com",
+            "content": "As superhero origin stories go, Batman’s might be the most famous. It goes back to his childhood, to one fateful night when young Bruce Wayne and his parents, the wealthy Thomas and Martha Wayne, are walking home from the movies in a part of Gotham City called Crime Alley. A nice family outing turns to tragedy when Thomas and Martha are murdered right in front of young Bruce by a mugger and, in that moment, Bruce swears to dedicate his life to fighting crime. Over the decades, that origin has seen some changes but the core is the same: a young boy’s life is forever changed by a senseless crime and it puts him on a path that leads to Batman.\nVideos by ComicBook.com\nBut what about Bruce’s life before that night? While the worst moment of his life is something that we talk about, write about, and know very well his actual childhood before the death of his parents is one we seem to know less about — but not for lack of information. It turns out that there’s actually a lot of things we know about young Bruce Wayne and his life before a small-time crook named Joe Chill changed everything. As with all things in comics, the details have shifted, changed, and been revised over the years, but here’s what we know.\n3) Young Bruce Wayne Was a Loner\nOne of the things that is fairly consistent across all tellings of young Bruce Wayne’s life before being orphaned is that he didn’t necessarily have a lot of friends — and that’s a detail that has actually ended up having impact on his adult life as well in more ways than one. The Legends of the Dark Knight Halloween Special #3 from Jeph Loeb and Tim Sale in particular helped to establish that Bruce was a lonely kid. We also know from Batman #615 (in the Hush storyline) from Loeb that Bruce didn’t have many friends in school because people were intimidated by the Wayne fortune. It didn’t seem to bother Tommy Elliott, who became his friend. We know how that turned out.\n2) Bruce Was Especially Close to His Mother and Gets Much of His Moral Code From His Father\nAnother element that comics have been consistent about over the decades is that Bruce had a close relationship with his mother. Nearly every writer who has approached Bruce’s childhood show him having a loving, close relationship with his mother but one of the better examples of it comes from another Loeb story, “Madness” in Batman: Legends of the Dark Knight Halloween Special #2, where we not only learn about Bruce spending time reading with his mother, but also just how special of a night the movie night was. Bruce’s relationship with his father, however, is often portrayed as a bit more complicated with Thomas often being portrayed as being a very busy physician whose work keeps him from spending as much time with his son as he’d like.\nThat doesn’t mean that Thomas isn’t an important figure in Bruce’s life, however. Thomas is a devoted doctor who is committed to his work and takes the oath of “do no harm” very seriously, so much so that we see in Detective Comics #1090 that when a young Bruce is exposed to that commitment, it shapes him and later becomes a major part of his own moral code as Batman.\n1) His Childhood Was One of Wealth and Privilege — But Not Just Because of the Waynes\nGiven that the Waynes were very wealthy people and a powerful family in Gotham, it’s not really news that young Bruce lived a life of privilege even before he was the heir to his family’s fortune following the death of his parents. However, what is often forgotten is that Bruce is actually part of two powerful Gotham families — the Waynes and the Kanes. Martha Wayne was a member of the Kane family which was just as wealth and powerful as the Waynes. This meant that he had ever advantage, including access to excellent schools. It is also a source of his own philanthropic inclinations.\nBecause of their immense wealth, the Wayne’s were very charitable. Martha in particular was very active with philanthropy and charitable causes — including children’s charities, such as an orphanage in Gotham. Caring for vulnerable children was an important cause for Martha and one could argue that it impacted Bruce later on considering him taking in Dick Grayson, Jason Todd, Tim Drake… though we’re not exactly sure Martha would be thrilled about the children becoming sidekicks.\nWhat is your favorite story in comics that highlights Bruce’s life before tragedy? Let us know in the comments.",
+            "extraction_status": "Success"
+        },
+        {
+            "title": "Batman | Official DC Character",
+            "url": "/go/v1/AbbxZB5DlJLcayVfEAEwtLGhPMQ6vECUxmWx8ovcgNN25gEEK1UXVAPTASbZDWc6wfz0CEaqD9yieblFTaIt8sDjJmHr85XcgCn35sQdn1PlBMz7v5MV0m4kFpyVzdZKwmsyPNW-Vwu0zAt8v8albbWz7q8yW3rmUa0hkR5VZSszgWtD1AZSruQogIzD33jxZROmSXdkCQ",
+            "snippet": "Young Bruce Wayne was a child of privilege, raised under the watchful eye of his parents, Thomas and Martha, in the upper echelons of Gotham City’s…",
+            "domain": "",
+            "content": "",
+            "extraction_status": "Failed: Request URL is missing an 'http://' or 'https://' protocol."
+        },
+        {
+            "title": "Origin of Batman - Wikipedia",
+            "url": "/go/v1/AbbxZB5DlJLcayVfEAEwtLGhPMQ6vECUxmWx8ovcgX-1DHDtbCzpa0qN5uVyP29syb8IMOoURYuA1ze3qX4E6cAOv3DFcpa-8SPb_SSrYqfQh7GPaVZrwFihQVOIh4n8WbOvT7-usZkbAUn39TSQfgFcDAXbPWqHcIkRgoD1lvQzhgYAWcbY5P05igYnQ4q8gZFaLpt3dwFEOjlDuFPhrAg",
+            "snippet": "2 days ago - Bruce Wayne is born to Dr. Thomas Wayne and his wife Martha, two wealthy and charitable Gotham City socialites.",
+            "domain": "",
+            "content": "",
+            "extraction_status": "Failed: Request URL is missing an 'http://' or 'https://' protocol."
+        },
+        {
+            "title": "The Complete History of Bruce Wayne: A Study of Before He Was Batman (1939, 1956, 1980, 1987, 1989, 1990, 1993, 2003, 2004, 2008, 2011, 2012) – The Literary and Cinematic Time Machine",
+            "url": "/go/v1/AbbxZB5DlJLcayVfEAEwtLGhPMQ6vECUxmWx8ovcg16-s09n5_mNzeWSXtTn---ChxztiDSWZtpdqrT6vFkliLnesmJgqgMovTIilfQ5id3-DSfnHtuXIz-f1hXTov00BMdVVoSFiYfuHpDYGcVpFl5ZEb5WPV-NJSNXZm7I3krLENgaHzGYQvC07aAggOsD9UlcdXeJV3-LbbqImCfSmdS-Pheg5SigfANiIA0BD_p0-gA2otS606s_K3GWboEDkDbMttfCsIrADC8nKMtg3XFbp-cOycoflQnqS7B9CXxeyyQMltc-40rtRe8XtWpO8L-hGKsfLgueFKFs3Vdca4sj-5UpOsK0_pmx40MGoEggxz0F5DpVaRKZ2nbdVjumHl-Q2ZXBLwrWV-BkwQ8K",
+            "snippet": "November 15, 2015 - We know that as a young boy his parents were gunned down by a robber in front of him.",
+            "domain": "",
+            "content": "",
+            "extraction_status": "Failed: Request URL is missing an 'http://' or 'https://' protocol."
+        },
+        {
+            "title": "The Evolution of Batman’s Origin | DC",
+            "url": "https://www.dc.com/blog/2023/09/13/the-evolution-of-batman-s-origin",
+            "snippet": "Sep 13, 2023 · The murder of Thomas and Martha Wayne is probably one of the most replayed scenes in comic books. It’s an important moment, since it led to Bruce Wayne’s creation of Batman. But how did that moment evolve?",
+            "domain": "www.dc.com",
+            "content": "",
+            "extraction_status": "Failed: Client error '403 Forbidden' for url 'https://www.dc.com/blog/2023/09/13/the-evolution-of-batman-s-origin'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        },
+        {
+            "title": "Batman (Bruce Wayne) | DC Database | Fandom",
+            "url": "https://dc.fandom.com/wiki/Batman_(Bruce_Wayne)",
+            "snippet": "Main article: Batman Origins Early Childhood Bruce Wayne was born sometime in February to wealthy physician Dr. Thomas Wayne and his wife Martha, who were themselves members of the prestigious Wayne and Kane families of Gotham City, respectively. [2] When he was three, Bruce's mother Martha was expecting a second child to be named Thomas Wayne, Jr.",
+            "domain": "dc.fandom.com",
+            "content": "",
+            "extraction_status": "Failed: Client error '403 Forbidden' for url 'https://dc.fandom.com/wiki/Batman_(Bruce_Wayne)'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        },
+        {
+            "title": "Modern Early Years | The Batman Chronology Project",
+            "url": "/go/v1/AbbxZB5DlJLcayVfEAEwtLGhPMQ6vECUxmWx8ovchFIjYoGPaDYrKYmqOAHI6oqR7mjrYqawOOGJstEx6oIHPeESBIW23q67FL7agyXcEznj8psVBdb-Xtx1X4__6Vs9_fMCaQoRA6jjXjQGMaat2Ml-lDfDbfyMEVTABfVRA7-Yz9-qfvBRP0QQMO0PMCx_KrMGs4tB7oBW2fG_BRabRLw2oakm5-fe_1S3YvgZ1eW759RUzrBYh5YmZnV5oKLkn_xrsoP-WtHHkvoG",
+            "snippet": "Bruce begins kindergarten and befriends a girl named Angie Willis. Bruce will remain friends with Angie throughout his school years.",
+            "domain": "",
+            "content": "",
+            "extraction_status": "Failed: Request URL is missing an 'http://' or 'https://' protocol."
+        },
+        {
+            "title": "Golden Early Years | The Batman Chronology Project",
+            "url": "/go/v1/AbbxZB5DlJLcayVfEAEwtLGhPMQ6vECUxmWx8ovchjKTQU3C9Zvm46YQuslUZpclzGUAuIfIQ3tviPvPdUK3G26k9jNXrrslA7pTynulSUUeXHBhYUSSlZmhFe8FhXP_0gcAVn9JzFtXU6Z1mC2fDrdhyw8hAyQ2e9-NmCjlEbeJJZh_EFmY3bmvxCXZTz-TlEO9WLGclfdd0iCpC5lqWcnR2V189TKYoonM_9hu_GtC_tmTtSHs8CPWJn7A_QU",
+            "snippet": "Bruce will also be very close with his uncle, Dr. Philip Wayne (Thomas’ brother). Bruce’s aunt, Agatha Wayne, will also be a presence in his life, though he will rarely see her.",
+            "domain": "",
+            "content": "",
+            "extraction_status": "Failed: Request URL is missing an 'http://' or 'https://' protocol."
+        },
+        {
+            "title": "dc - What was Bruce Wayne's childhood like? - Science Fiction & Fantasy Stack Exchange",
+            "url": "/go/v1/AbbxZB5DlJLcayVfEAEwtLGhPMQ6vECUxmWx8ovch65kjw5PmRAxMtu1X7I89FdDxgfqZeO_z7Vdsgcl25-OfIiqK7JWx1Lt8pi21_2UgUPljQ7orRK1WALs-2Vyix_nuG3d-8n3dyGjSGPE3uIm_Y1-k0YRhDeUDF6_RCvkf8vVzna9InfWYeNxXoVEtvLsBD0-_midVTz-VxqRhFC5h2Gz_BTBAZNOCeFiA93r0StqAyxGvVBxCauYZBlWu-quWWNGgrfS5A8",
+            "snippet": "",
+            "domain": "",
+            "content": "",
+            "extraction_status": "Failed: Request URL is missing an 'http://' or 'https://' protocol."
+        },
+        {
+            "title": "Batman (Bruce Wayne) | DC Database | Fandom",
+            "url": "/go/v1/AbbxZB5DlJLcayVfEAEwtLGhPMQ6vECUxmWx8ovciNb9vcRi_eBpxsvys3lbyhkS0L98G7ai_IQBRAgtvzZk9Q-Jaoj7kuBysUfFNXieuG2sSiMCldHMQjUfVWnkKntAe1TwDJLDPob4RUZ9R8NvkmhaZXDrClNGjbOEQi_sGi4usI0Yqxky2zuvHtRDDFHEA4rhuoMrKAABiw2JO9SN52kL",
+            "snippet": "November 16, 2026 - Following his parents' deaths, Bruce attempted to commit suicide with a razor blade.",
+            "domain": "",
+            "content": "",
+            "extraction_status": "Failed: Request URL is missing an 'http://' or 'https://' protocol."
+        },
+        {
+            "title": "Batman (Bruce Wayne) - DC Animated Universe - History - Superhero Database",
+            "url": "/go/v1/AbbxZB5DlJLcayVfEAEwtLGhPMQ6vECUxmWx8ovcjFfByZkUX9OVNqBuNRt49HI3BFZ3UUMSNdjb2a2fHU6ky1KwCOJuATQwKQpH35gGDRkoBcMJM6cFRG373_mc7V5CmGmcuf2wqnnVd_DNTaBGL-q6ou71dz-thkoZth52cYTRfJdvkV-XKJlmmOiI7GCCuOfRzQkjmZwRjh1QrG9nMykeQlS5zgM",
+            "snippet": "Bruce Wayne was orphaned as a child when he witnessed his parents, Thomas and Martha Wayne, brutally gunned down in a random mugging.",
+            "domain": "",
+            "content": "",
+            "extraction_status": "Failed: Request URL is missing an 'http://' or 'https://' protocol."
+        },
+        {
+            "title": "Batman Was Born In A Schoolyard Fight",
+            "url": "/go/v1/AbbxZB5DlJLcayVfEAEwtLGhPMQ6vECUxmWx8ovcjTdQmRD2P3Zo-ATWrmIdflesjiMwOg8Zn37uSQA9BpgIldAZ05U2IY5RO50Tu1SbHMqi-KA5uR2oqywiM94MvvNb7JaiKAaKiVjUSLLMuG51nPmsAewvd7vjfvQBkkQ7x1neJso31xD4Zc-SHGYZKJ_arjw-jJyYbVGi_G08gbZudfEMGU498hhbe-ijyQY",
+            "snippet": "January 22, 2022 - The comic picks up on Bruce Wayne's formative years, showing the early stages of the orphan processing his grief, his urge for vengeance…",
+            "domain": "",
+            "content": "",
+            "extraction_status": "Failed: Request URL is missing an 'http://' or 'https://' protocol."
+        }
+    ]
+}
